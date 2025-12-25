@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "560730465984",
+    "project_id": "gradutionproject12-cb481",
+    "storage_bucket": "gradutionproject12-cb481.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:560730465984:android:667bdd00428d5b52f3ef25",
+        "android_client_info": {
+          "package_name": "com.example.gradution_project"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD8ZPKNrWaXCBkCvgX-Pu7Ao8zGfFI9kJM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
