@@ -3,7 +3,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:gradution_project/core/firebase/firebase.dart';
 import 'package:gradution_project/feather/auth/cubit/logic.dart';
-import 'package:gradution_project/feather/auth/signup/signup.dart';
+import 'package:gradution_project/feather/splash/splash_screen.dart';
 import 'package:gradution_project/firebase_options.dart';
 
 // void main() async {
@@ -32,10 +32,9 @@ import 'package:gradution_project/firebase_options.dart';
 //   }
 // }
 
-
 void main() async {
   WidgetsFlutterBinding.ensureInitialized();
-  await Firebase.initializeApp(options: DefaultFirebaseOptions .currentPlatform);
+  await Firebase.initializeApp(options: DefaultFirebaseOptions.currentPlatform);
 
   runApp(MyApp());
 }
@@ -55,7 +54,7 @@ class MyApp extends StatelessWidget {
         ],
         child: MaterialApp(
           debugShowCheckedModeBanner: false,
-          home: SignUpScreen(),
+          home: SplashScreen(),
         ),
       ),
     );
